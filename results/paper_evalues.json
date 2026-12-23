@@ -1,0 +1,49 @@
+{
+  "source": "Wang et al. J Dent 2026;172:106789 (JAGES), published HRs; 6-year cumulative mortality about 11% (rare-outcome approximation is the appropriate one)",
+  "results": {
+    "tongue_cleaner": {
+      "rare_outcome": {
+        "estimate": 0.77,
+        "lower": 0.68,
+        "upper": 0.87,
+        "rr": 0.77,
+        "rr_ci_limit": 0.87,
+        "evalue_point": 1.9215,
+        "evalue_ci": 1.5639,
+        "rare": true
+      },
+      "common_outcome": {
+        "estimate": 0.77,
+        "lower": 0.68,
+        "upper": 0.87,
+        "rr": 0.8344,
+        "rr_ci_limit": 0.908,
+        "evalue_point": 1.6861,
+        "evalue_ci": 1.4354,
+        "rare": false
+      }
+    },
+    "interdental_cleaner": {
+      "rare_outcome": {
+        "estimate": 0.89,
+        "lower": 0.8,
+        "upper": 0.99,
+        "rr": 0.89,
+        "rr_ci_limit": 0.99,
+        "evalue_point": 1.4962,
+        "evalue_ci": 1.1111,
+        "rare": true
+      },
+      "common_outcome": {
+        "estimate": 0.89,
+        "lower": 0.8,
+        "upper": 0.99,
+        "rr": 0.9224,
+        "rr_ci_limit": 0.9931,
+        "evalue_point": 1.3861,
+        "evalue_ci": 1.0909,
+        "rare": false
+      }
+    }
+  }
+}

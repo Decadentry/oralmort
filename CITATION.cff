@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the source paper and NCHS for the data."
+title: "oralmort: oral-health practices and mortality with IPW Cox models, negative controls, E-values and effect-modification power"
+abstract: "Python library and open NHANES 2011-2014 linked-mortality analysis of oral-health practices and all-cause mortality, motivated by Wang et al. (J Dent 2026). Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/Decadentry/oralmort"
+keywords:
+  - oral health
+  - mortality
+  - epidemiology
+  - inverse probability weighting
+  - E-value
+  - negative control
+  - NHANES
+references:
+  - type: article
+    title: "Routine oral health practices and all-cause mortality among older Japanese adults: A 6-year cohort study"
+    authors:
+      - family-names: "Wang"
+        given-names: "Kewei"
+      - family-names: "Matsuyama"
+        given-names: "Yusuke"
+      - family-names: "Kiuchi"
+        given-names: "Sakura"
+      - family-names: "Kusama"
+        given-names: "Taro"
+      - family-names: "Ho"
+        given-names: "Duc Sy Minh"
+      - family-names: "Aida"
+        given-names: "Jun"
+    journal: "Journal of Dentistry"
+    volume: 172
+    start: 106789
+    year: 2026
+    doi: "10.1016/j.jdent.2026.106789"

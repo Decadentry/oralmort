@@ -1,0 +1,13 @@
+{
+  "title": "oralmort: oral-health practices and mortality with IPW Cox models, negative controls, E-values and effect-modification power",
+  "upload_type": "software",
+  "description": "Python library (E-values, stabilised IPW with balance diagnostics, weighted Cox with cluster-robust variance, power for effect modification) and an open analysis of oral-health practices and all-cause mortality in NHANES 2011-2014 dentate adults aged 65+ with NCHS public-use linked mortality to 2019, motivated by Wang et al., J Dent 2026 (JAGES). Includes an adjustment ladder, a negative-control exposure, cause-specific hazards and sensitivity analyses. Research and education use only; not a medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "affiliation": "Decadentry", "orcid": "0009-0007-8481-0498"}
+  ],
+  "keywords": ["oral health", "mortality", "epidemiology", "inverse probability weighting", "E-value", "negative control", "NHANES", "survival analysis"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1016/j.jdent.2026.106789", "relation": "references", "resource_type": "publication-article"}
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "note": "Wald test of log ratio of HRs; var ~ sum of 1/expected events in the 4 cells; JAGES-like risk from 17.3 deaths/1000 PY over 6.6 years (paper)",
+  "results": {
+    "jages_like": {
+      "n": 9676,
+      "cumulative_risk_unexposed_assumed": 0.1079,
+      "grid": [
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.3228,
+          "detectable_ratio_80": 0.5135
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.1659,
+          "detectable_ratio_80": 0.5294
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.205,
+          "detectable_ratio_80": 0.5758
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.4977,
+          "detectable_ratio_80": 0.5997
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.2431,
+          "detectable_ratio_80": 0.6092
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.2809,
+          "detectable_ratio_80": 0.6354
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.5184,
+          "detectable_ratio_80": 0.6076
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.2543,
+          "detectable_ratio_80": 0.6176
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.2968,
+          "detectable_ratio_80": 0.6449
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.7333,
+          "detectable_ratio_80": 0.6792
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.3789,
+          "detectable_ratio_80": 0.6848
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.4176,
+          "detectable_ratio_80": 0.6998
+        }
+      ]
+    },
+    "nhanes_cohort": {
+      "n": 1762,
+      "cumulative_risk_unexposed_assumed": 0.2548,
+      "grid": [
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.1696,
+          "detectable_ratio_80": 0.3674
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.1,
+          "detectable_ratio_80": 0.3835
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.1154,
+          "detectable_ratio_80": 0.4315
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.2544,
+          "detectable_ratio_80": 0.4629
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.1331,
+          "detectable_ratio_80": 0.4733
+        },
+        {
+          "p_exposed": 0.2,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.1483,
+          "detectable_ratio_80": 0.5021
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.2647,
+          "detectable_ratio_80": 0.4716
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.1376,
+          "detectable_ratio_80": 0.4825
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.2,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.1547,
+          "detectable_ratio_80": 0.5127
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.7,
+          "power": 0.4008,
+          "detectable_ratio_80": 0.5571
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 0.8,
+          "power": 0.1934,
+          "detectable_ratio_80": 0.5637
+        },
+        {
+          "p_exposed": 0.5,
+          "p_moderator": 0.5,
+          "hr_reference": 0.8,
+          "ratio_of_hrs": 1.25,
+          "power": 0.2103,
+          "detectable_ratio_80": 0.5811
+        }
+      ]
+    }
+  }
+}

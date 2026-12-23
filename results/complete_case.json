@@ -1,0 +1,135 @@
+{
+  "visit_12m": {
+    "hr": 0.8977,
+    "lower": 0.5835,
+    "upper": 1.3811,
+    "log_hr": -0.1079,
+    "se": 0.2198,
+    "p": 0.6235,
+    "n": 1478,
+    "events": 343.0,
+    "exposed": 1022,
+    "prevalence_weighted": 0.7747,
+    "max_abs_smd_before": 0.8285,
+    "max_abs_smd_after": 0.1278,
+    "ps_range": [
+      0.0709,
+      0.987
+    ],
+    "weight_max": 3.877
+  },
+  "preventive_visit_12m": {
+    "hr": 0.9896,
+    "lower": 0.7077,
+    "upper": 1.3838,
+    "log_hr": -0.0105,
+    "se": 0.1711,
+    "p": 0.9512,
+    "n": 1478,
+    "events": 343.0,
+    "exposed": 687,
+    "prevalence_weighted": 0.5718,
+    "max_abs_smd_before": 0.6703,
+    "max_abs_smd_after": 0.0355,
+    "ps_range": [
+      0.0265,
+      0.9308
+    ],
+    "weight_max": 4.0565
+  },
+  "treatment_visit_12m": {
+    "hr": 0.9629,
+    "lower": 0.6259,
+    "upper": 1.4813,
+    "log_hr": -0.0378,
+    "se": 0.2198,
+    "p": 0.8633,
+    "n": 1478,
+    "events": 343.0,
+    "exposed": 316,
+    "prevalence_weighted": 0.1932,
+    "max_abs_smd_before": 0.2489,
+    "max_abs_smd_after": 0.0479,
+    "ps_range": [
+      0.071,
+      0.6303
+    ],
+    "weight_max": 1.6028
+  },
+  "interdental_any": {
+    "hr": 0.9131,
+    "lower": 0.6251,
+    "upper": 1.3337,
+    "log_hr": -0.0909,
+    "se": 0.1933,
+    "p": 0.6381,
+    "n": 1476,
+    "events": 342.0,
+    "exposed": 1006,
+    "prevalence_weighted": 0.7525,
+    "max_abs_smd_before": 0.6991,
+    "max_abs_smd_after": 0.054,
+    "ps_range": [
+      0.0812,
+      0.9689
+    ],
+    "weight_max": 2.9749
+  },
+  "interdental_daily": {
+    "hr": 0.766,
+    "lower": 0.5515,
+    "upper": 1.064,
+    "log_hr": -0.2666,
+    "se": 0.1677,
+    "p": 0.1118,
+    "n": 1476,
+    "events": 342.0,
+    "exposed": 603,
+    "prevalence_weighted": 0.4437,
+    "max_abs_smd_before": 0.3317,
+    "max_abs_smd_after": 0.0352,
+    "ps_range": [
+      0.0667,
+      0.8446
+    ],
+    "weight_max": 2.4255
+  },
+  "mouthwash_any": {
+    "hr": 0.9956,
+    "lower": 0.7604,
+    "upper": 1.3035,
+    "log_hr": -0.0044,
+    "se": 0.1375,
+    "p": 0.9743,
+    "n": 1476,
+    "events": 342.0,
+    "exposed": 835,
+    "prevalence_weighted": 0.5174,
+    "max_abs_smd_before": 0.1971,
+    "max_abs_smd_after": 0.0105,
+    "ps_range": [
+      0.2987,
+      0.9034
+    ],
+    "weight_max": 2.7143
+  },
+  "oral_cancer_exam": {
+    "hr": 0.9294,
+    "lower": 0.7289,
+    "upper": 1.1851,
+    "log_hr": -0.0732,
+    "se": 0.124,
+    "p": 0.555,
+    "n": 1456,
+    "events": 335.0,
+    "exposed": 565,
+    "prevalence_weighted": 0.496,
+    "max_abs_smd_before": 0.4618,
+    "max_abs_smd_after": 0.0619,
+    "ps_range": [
+      0.0174,
+      0.8337
+    ],
+    "weight_max": 3.186
+  }
+}

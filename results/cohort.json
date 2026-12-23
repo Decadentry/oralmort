@@ -1,0 +1,112 @@
+{
+  "flow": [
+    {
+      "step": "NHANES 2011-2014 participants",
+      "n": 19931
+    },
+    {
+      "step": "aged 65+ (age top-coded at 80)",
+      "n": 2556
+    },
+    {
+      "step": "interviewed and examined in the MEC (RIDSTATR = 2)",
+      "n": 2431
+    },
+    {
+      "step": "eligible for mortality linkage",
+      "n": 2428
+    },
+    {
+      "step": "follow-up time from the examination available and > 0 months",
+      "n": 2426
+    },
+    {
+      "step": "complete dentition examination",
+      "n": 2253
+    },
+    {
+      "step": "dentate (>= 1 permanent tooth)",
+      "n": 1763
+    },
+    {
+      "step": "answered the last-dental-visit question",
+      "n": 1762
+    }
+  ],
+  "n": 1762,
+  "deaths": 449,
+  "person_years": 10758.25,
+  "rate_per_1000py": 41.7354,
+  "median_followup_months": 76.0,
+  "max_followup_months": 110.0,
+  "deaths_by_cause": {
+    "heart": 134,
+    "cancer": 101,
+    "other": 98,
+    "cerebrovascular": 26,
+    "chronic_lower_respiratory": 23,
+    "alzheimer": 17,
+    "diabetes": 16,
+    "unintentional_injury": 13,
+    "influenza_pneumonia": 12,
+    "kidney": 9
+  },
+  "weighted_mean_age": 72.7081,
+  "share_age_80_topcoded": 0.2509,
+  "weighted_male": 0.4487,
+  "prevalence": {
+    "visit_12m": {
+      "n_answered": 1762,
+      "n_exposed": 1181,
+      "weighted": 0.759
+    },
+    "preventive_visit_12m": {
+      "n_answered": 1762,
+      "n_exposed": 790,
+      "weighted": 0.5592
+    },
+    "treatment_visit_12m": {
+      "n_answered": 1762,
+      "n_exposed": 367,
+      "weighted": 0.1894
+    },
+    "interdental_any": {
+      "n_answered": 1760,
+      "n_exposed": 1163,
+      "weighted": 0.7343
+    },
+    "interdental_daily": {
+      "n_answered": 1760,
+      "n_exposed": 700,
+      "weighted": 0.4334
+    },
+    "mouthwash_any": {
+      "n_answered": 1760,
+      "n_exposed": 1013,
+      "weighted": 0.5262
+    },
+    "oral_cancer_exam": {
+      "n_answered": 1731,
+      "n_exposed": 629,
+      "weighted": 0.4801
+    }
+  },
+  "missing_counts": {
+    "education": 4,
+    "pir": 152,
+    "smoking": 2,
+    "current_drinker": 89,
+    "bmi": 32,
+    "recreational_activity": 0,
+    "depression": 121
+  },
+  "definitions": {
+    "visit_12m": "Dental visit in the past 12 months (OHQ030 1-2)",
+    "preventive_visit_12m": "Past-12-month visit whose main reason was a check-up/cleaning (OHQ030 1-2 and OHQ033 1-2)",
+    "treatment_visit_12m": "Past-12-month visit whose main reason was a problem or treatment (OHQ030 1-2 and OHQ033 3-4)",
+    "interdental_any": "Dental floss or another interdental device on >= 1 of the past 7 days (OHQ870 >= 1)",
+    "interdental_daily": "Dental floss or another interdental device on all 7 days (OHQ870 = 7)",
+    "mouthwash_any": "Mouthwash for a dental problem on >= 1 of the past 7 days (OHQ875 >= 1)",
+    "oral_cancer_exam": "Ever had an oral cancer examination (OHQ880 = 1 or OHQ885 = 1)"
+  }
+}

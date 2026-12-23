@@ -1,0 +1,541 @@
+{
+  "note": "IPW (primary weights, not re-estimated within moderator levels) Cox with exposure x moderator; participants with a missing moderator dropped for that moderator; Holm within exposure; 4 of 6 practices tested",
+  "results": {
+    "visit_12m": {
+      "age_75plus": {
+        "hr_moderator_0": 0.7391,
+        "hr_moderator_1": 0.8529,
+        "ratio": 1.1541,
+        "ratio_lower": 0.5375,
+        "ratio_upper": 2.478,
+        "p": 0.7132,
+        "n_moderator_1": 725,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "male": {
+        "hr_moderator_0": 0.6786,
+        "hr_moderator_1": 1.0592,
+        "ratio": 1.5609,
+        "ratio_lower": 0.8132,
+        "ratio_upper": 2.9958,
+        "p": 0.1807,
+        "n_moderator_1": 853,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "college": {
+        "hr_moderator_0": 0.9235,
+        "hr_moderator_1": 0.6551,
+        "ratio": 0.7094,
+        "ratio_lower": 0.2869,
+        "ratio_upper": 1.7539,
+        "p": 0.4572,
+        "n_moderator_1": 446,
+        "n_used": 1758,
+        "p_holm": 1.0
+      },
+      "pir_below_2": {
+        "hr_moderator_0": 0.8128,
+        "hr_moderator_1": 1.1413,
+        "ratio": 1.4042,
+        "ratio_lower": 0.6477,
+        "ratio_upper": 3.0441,
+        "p": 0.3899,
+        "n_moderator_1": 730,
+        "n_used": 1610,
+        "p_holm": 1.0
+      },
+      "ever_smoker": {
+        "hr_moderator_0": 0.8374,
+        "hr_moderator_1": 0.8357,
+        "ratio": 0.998,
+        "ratio_lower": 0.517,
+        "ratio_upper": 1.9264,
+        "p": 0.9952,
+        "n_moderator_1": 808,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "current_drinker": {
+        "hr_moderator_0": 0.7462,
+        "hr_moderator_1": 1.0375,
+        "ratio": 1.3904,
+        "ratio_lower": 0.6669,
+        "ratio_upper": 2.899,
+        "p": 0.3793,
+        "n_moderator_1": 915,
+        "n_used": 1673,
+        "p_holm": 1.0
+      },
+      "bmi_30plus": {
+        "hr_moderator_0": 0.935,
+        "hr_moderator_1": 0.6354,
+        "ratio": 0.6796,
+        "ratio_lower": 0.3579,
+        "ratio_upper": 1.2906,
+        "p": 0.2379,
+        "n_moderator_1": 602,
+        "n_used": 1730,
+        "p_holm": 1.0
+      },
+      "recreational_activity": {
+        "hr_moderator_0": 0.8308,
+        "hr_moderator_1": 0.9317,
+        "ratio": 1.1215,
+        "ratio_lower": 0.5405,
+        "ratio_upper": 2.3267,
+        "p": 0.7582,
+        "n_moderator_1": 732,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "lives_alone": {
+        "hr_moderator_0": 0.8146,
+        "hr_moderator_1": 0.9135,
+        "ratio": 1.1214,
+        "ratio_lower": 0.5991,
+        "ratio_upper": 2.0991,
+        "p": 0.7202,
+        "n_moderator_1": 453,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "fair_poor_health": {
+        "hr_moderator_0": 0.8115,
+        "hr_moderator_1": 0.9797,
+        "ratio": 1.2073,
+        "ratio_lower": 0.5732,
+        "ratio_upper": 2.5431,
+        "p": 0.6201,
+        "n_moderator_1": 465,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "teeth_below_20": {
+        "hr_moderator_0": 0.7753,
+        "hr_moderator_1": 0.9456,
+        "ratio": 1.2197,
+        "ratio_lower": 0.6994,
+        "ratio_upper": 2.127,
+        "p": 0.484,
+        "n_moderator_1": 710,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "depression": {
+        "hr_moderator_0": 0.8989,
+        "hr_moderator_1": 0.7346,
+        "ratio": 0.8172,
+        "ratio_lower": 0.2317,
+        "ratio_upper": 2.8828,
+        "p": 0.7536,
+        "n_moderator_1": 117,
+        "n_used": 1641,
+        "p_holm": 1.0
+      }
+    },
+    "preventive_visit_12m": {
+      "age_75plus": {
+        "hr_moderator_0": 1.18,
+        "hr_moderator_1": 0.7537,
+        "ratio": 0.6387,
+        "ratio_lower": 0.3567,
+        "ratio_upper": 1.1438,
+        "p": 0.1315,
+        "n_moderator_1": 725,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "male": {
+        "hr_moderator_0": 0.937,
+        "hr_moderator_1": 0.9781,
+        "ratio": 1.0439,
+        "ratio_lower": 0.6433,
+        "ratio_upper": 1.694,
+        "p": 0.8619,
+        "n_moderator_1": 853,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "college": {
+        "hr_moderator_0": 0.9263,
+        "hr_moderator_1": 1.0444,
+        "ratio": 1.1275,
+        "ratio_lower": 0.585,
+        "ratio_upper": 2.1731,
+        "p": 0.7199,
+        "n_moderator_1": 446,
+        "n_used": 1758,
+        "p_holm": 1.0
+      },
+      "pir_below_2": {
+        "hr_moderator_0": 1.0451,
+        "hr_moderator_1": 0.9754,
+        "ratio": 0.9333,
+        "ratio_lower": 0.5483,
+        "ratio_upper": 1.5887,
+        "p": 0.7994,
+        "n_moderator_1": 730,
+        "n_used": 1610,
+        "p_holm": 1.0
+      },
+      "ever_smoker": {
+        "hr_moderator_0": 1.012,
+        "hr_moderator_1": 0.8801,
+        "ratio": 0.8697,
+        "ratio_lower": 0.5548,
+        "ratio_upper": 1.3633,
+        "p": 0.5427,
+        "n_moderator_1": 808,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "current_drinker": {
+        "hr_moderator_0": 0.9178,
+        "hr_moderator_1": 1.0433,
+        "ratio": 1.1367,
+        "ratio_lower": 0.7338,
+        "ratio_upper": 1.7609,
+        "p": 0.5662,
+        "n_moderator_1": 915,
+        "n_used": 1673,
+        "p_holm": 1.0
+      },
+      "bmi_30plus": {
+        "hr_moderator_0": 1.0466,
+        "hr_moderator_1": 0.7905,
+        "ratio": 0.7553,
+        "ratio_lower": 0.3939,
+        "ratio_upper": 1.4483,
+        "p": 0.3981,
+        "n_moderator_1": 602,
+        "n_used": 1730,
+        "p_holm": 1.0
+      },
+      "recreational_activity": {
+        "hr_moderator_0": 0.8646,
+        "hr_moderator_1": 1.2289,
+        "ratio": 1.4213,
+        "ratio_lower": 0.7712,
+        "ratio_upper": 2.6196,
+        "p": 0.2597,
+        "n_moderator_1": 732,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "lives_alone": {
+        "hr_moderator_0": 0.9883,
+        "hr_moderator_1": 0.8531,
+        "ratio": 0.8632,
+        "ratio_lower": 0.4682,
+        "ratio_upper": 1.5915,
+        "p": 0.6375,
+        "n_moderator_1": 453,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "fair_poor_health": {
+        "hr_moderator_0": 0.9579,
+        "hr_moderator_1": 0.9586,
+        "ratio": 1.0007,
+        "ratio_lower": 0.53,
+        "ratio_upper": 1.8896,
+        "p": 0.9982,
+        "n_moderator_1": 465,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "teeth_below_20": {
+        "hr_moderator_0": 0.9254,
+        "hr_moderator_1": 0.9954,
+        "ratio": 1.0756,
+        "ratio_lower": 0.62,
+        "ratio_upper": 1.866,
+        "p": 0.7954,
+        "n_moderator_1": 710,
+        "n_used": 1762,
+        "p_holm": 1.0
+      },
+      "depression": {
+        "hr_moderator_0": 0.94,
+        "hr_moderator_1": 1.1023,
+        "ratio": 1.1727,
+        "ratio_lower": 0.362,
+        "ratio_upper": 3.7985,
+        "p": 0.7905,
+        "n_moderator_1": 117,
+        "n_used": 1641,
+        "p_holm": 1.0
+      }
+    },
+    "interdental_any": {
+      "age_75plus": {
+        "hr_moderator_0": 1.0111,
+        "hr_moderator_1": 0.7729,
+        "ratio": 0.7644,
+        "ratio_lower": 0.3935,
+        "ratio_upper": 1.4848,
+        "p": 0.4276,
+        "n_moderator_1": 723,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "male": {
+        "hr_moderator_0": 0.8853,
+        "hr_moderator_1": 0.8778,
+        "ratio": 0.9915,
+        "ratio_lower": 0.621,
+        "ratio_upper": 1.5831,
+        "p": 0.9714,
+        "n_moderator_1": 851,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "college": {
+        "hr_moderator_0": 0.8708,
+        "hr_moderator_1": 0.9228,
+        "ratio": 1.0597,
+        "ratio_lower": 0.5592,
+        "ratio_upper": 2.0081,
+        "p": 0.8589,
+        "n_moderator_1": 446,
+        "n_used": 1756,
+        "p_holm": 1.0
+      },
+      "pir_below_2": {
+        "hr_moderator_0": 0.7297,
+        "hr_moderator_1": 1.1546,
+        "ratio": 1.5824,
+        "ratio_lower": 0.8619,
+        "ratio_upper": 2.9052,
+        "p": 0.1387,
+        "n_moderator_1": 729,
+        "n_used": 1608,
+        "p_holm": 1.0
+      },
+      "ever_smoker": {
+        "hr_moderator_0": 1.1461,
+        "hr_moderator_1": 0.6723,
+        "ratio": 0.5866,
+        "ratio_lower": 0.315,
+        "ratio_upper": 1.0923,
+        "p": 0.0927,
+        "n_moderator_1": 806,
+        "n_used": 1758,
+        "p_holm": 1.0
+      },
+      "current_drinker": {
+        "hr_moderator_0": 0.6804,
+        "hr_moderator_1": 1.1267,
+        "ratio": 1.656,
+        "ratio_lower": 0.9027,
+        "ratio_upper": 3.038,
+        "p": 0.1032,
+        "n_moderator_1": 914,
+        "n_used": 1671,
+        "p_holm": 1.0
+      },
+      "bmi_30plus": {
+        "hr_moderator_0": 0.8371,
+        "hr_moderator_1": 0.9211,
+        "ratio": 1.1003,
+        "ratio_lower": 0.5291,
+        "ratio_upper": 2.2881,
+        "p": 0.798,
+        "n_moderator_1": 601,
+        "n_used": 1728,
+        "p_holm": 1.0
+      },
+      "recreational_activity": {
+        "hr_moderator_0": 0.9272,
+        "hr_moderator_1": 0.771,
+        "ratio": 0.8316,
+        "ratio_lower": 0.3929,
+        "ratio_upper": 1.7601,
+        "p": 0.6298,
+        "n_moderator_1": 731,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "lives_alone": {
+        "hr_moderator_0": 0.833,
+        "hr_moderator_1": 1.0249,
+        "ratio": 1.2304,
+        "ratio_lower": 0.6864,
+        "ratio_upper": 2.2055,
+        "p": 0.4862,
+        "n_moderator_1": 452,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "fair_poor_health": {
+        "hr_moderator_0": 0.8255,
+        "hr_moderator_1": 0.9912,
+        "ratio": 1.2007,
+        "ratio_lower": 0.638,
+        "ratio_upper": 2.2597,
+        "p": 0.5708,
+        "n_moderator_1": 464,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "teeth_below_20": {
+        "hr_moderator_0": 0.8532,
+        "hr_moderator_1": 0.8913,
+        "ratio": 1.0447,
+        "ratio_lower": 0.5608,
+        "ratio_upper": 1.9458,
+        "p": 0.8905,
+        "n_moderator_1": 709,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "depression": {
+        "hr_moderator_0": 0.8968,
+        "hr_moderator_1": 0.9687,
+        "ratio": 1.0802,
+        "ratio_lower": 0.3205,
+        "ratio_upper": 3.6406,
+        "p": 0.901,
+        "n_moderator_1": 117,
+        "n_used": 1639,
+        "p_holm": 1.0
+      }
+    },
+    "mouthwash_any": {
+      "age_75plus": {
+        "hr_moderator_0": 1.0965,
+        "hr_moderator_1": 0.8447,
+        "ratio": 0.7704,
+        "ratio_lower": 0.5064,
+        "ratio_upper": 1.172,
+        "p": 0.223,
+        "n_moderator_1": 725,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "male": {
+        "hr_moderator_0": 0.928,
+        "hr_moderator_1": 0.9691,
+        "ratio": 1.0443,
+        "ratio_lower": 0.6634,
+        "ratio_upper": 1.6438,
+        "p": 0.8515,
+        "n_moderator_1": 851,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "college": {
+        "hr_moderator_0": 0.9383,
+        "hr_moderator_1": 1.0154,
+        "ratio": 1.0821,
+        "ratio_lower": 0.6566,
+        "ratio_upper": 1.7835,
+        "p": 0.7568,
+        "n_moderator_1": 446,
+        "n_used": 1756,
+        "p_holm": 1.0
+      },
+      "pir_below_2": {
+        "hr_moderator_0": 1.0413,
+        "hr_moderator_1": 0.8972,
+        "ratio": 0.8616,
+        "ratio_lower": 0.5112,
+        "ratio_upper": 1.4522,
+        "p": 0.5761,
+        "n_moderator_1": 729,
+        "n_used": 1608,
+        "p_holm": 1.0
+      },
+      "ever_smoker": {
+        "hr_moderator_0": 0.9861,
+        "hr_moderator_1": 0.899,
+        "ratio": 0.9117,
+        "ratio_lower": 0.6187,
+        "ratio_upper": 1.3435,
+        "p": 0.6402,
+        "n_moderator_1": 807,
+        "n_used": 1758,
+        "p_holm": 1.0
+      },
+      "current_drinker": {
+        "hr_moderator_0": 0.8289,
+        "hr_moderator_1": 1.0152,
+        "ratio": 1.2247,
+        "ratio_lower": 0.8292,
+        "ratio_upper": 1.8091,
+        "p": 0.3084,
+        "n_moderator_1": 915,
+        "n_used": 1671,
+        "p_holm": 1.0
+      },
+      "bmi_30plus": {
+        "hr_moderator_0": 1.0251,
+        "hr_moderator_1": 0.8002,
+        "ratio": 0.7807,
+        "ratio_lower": 0.4368,
+        "ratio_upper": 1.3952,
+        "p": 0.4033,
+        "n_moderator_1": 602,
+        "n_used": 1728,
+        "p_holm": 1.0
+      },
+      "recreational_activity": {
+        "hr_moderator_0": 0.9547,
+        "hr_moderator_1": 0.9561,
+        "ratio": 1.0015,
+        "ratio_lower": 0.6196,
+        "ratio_upper": 1.6187,
+        "p": 0.9952,
+        "n_moderator_1": 732,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "lives_alone": {
+        "hr_moderator_0": 1.0489,
+        "hr_moderator_1": 0.6991,
+        "ratio": 0.6665,
+        "ratio_lower": 0.3762,
+        "ratio_upper": 1.1807,
+        "p": 0.1643,
+        "n_moderator_1": 453,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "fair_poor_health": {
+        "hr_moderator_0": 0.9302,
+        "hr_moderator_1": 0.9318,
+        "ratio": 1.0018,
+        "ratio_lower": 0.6721,
+        "ratio_upper": 1.4932,
+        "p": 0.993,
+        "n_moderator_1": 463,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "teeth_below_20": {
+        "hr_moderator_0": 1.0426,
+        "hr_moderator_1": 0.8053,
+        "ratio": 0.7724,
+        "ratio_lower": 0.5013,
+        "ratio_upper": 1.19,
+        "p": 0.2415,
+        "n_moderator_1": 708,
+        "n_used": 1760,
+        "p_holm": 1.0
+      },
+      "depression": {
+        "hr_moderator_0": 0.9424,
+        "hr_moderator_1": 1.1685,
+        "ratio": 1.2399,
+        "ratio_lower": 0.4216,
+        "ratio_upper": 3.6463,
+        "p": 0.696,
+        "n_moderator_1": 117,
+        "n_used": 1639,
+        "p_holm": 1.0
+      }
+    }
+  }
+}

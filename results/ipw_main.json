@@ -1,0 +1,767 @@
+{
+  "covariates": [
+    "age",
+    "age2",
+    "male",
+    "ethnicity",
+    "education",
+    "pir",
+    "pir_missing",
+    "lives_alone",
+    "insured",
+    "cycle",
+    "smoking",
+    "current_drinker",
+    "bmi",
+    "bmi_missing",
+    "recreational_activity",
+    "self_rated_health",
+    "depression",
+    "teeth"
+  ],
+  "results": {
+    "visit_12m": {
+      "hr": 0.8388,
+      "lower": 0.5742,
+      "upper": 1.2253,
+      "log_hr": -0.1758,
+      "se": 0.1934,
+      "p": 0.3632,
+      "n": 1762,
+      "events": 449.0,
+      "exposed": 1181,
+      "prevalence_weighted": 0.759,
+      "max_abs_smd_before": 0.8018,
+      "max_abs_smd_after": 0.1122,
+      "ps_range": [
+        0.0744,
+        0.9795
+      ],
+      "weight_max": 3.8392,
+      "evalue": {
+        "estimate": 0.8388,
+        "lower": 0.5742,
+        "upper": 1.2253,
+        "rr": 0.8853,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.5121,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2548,
+      "no_survey_weights": {
+        "hr": 0.7752,
+        "lower": 0.601,
+        "upper": 0.9998,
+        "log_hr": -0.2547,
+        "se": 0.1299,
+        "p": 0.0499,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.6703,
+        "max_abs_smd_before": 0.7333,
+        "max_abs_smd_after": 0.1123,
+        "ps_range": [
+          0.1134,
+          0.971
+        ],
+        "weight_max": 3.3756
+      },
+      "untruncated": {
+        "hr": 0.8503,
+        "lower": 0.5769,
+        "upper": 1.2534,
+        "log_hr": -0.1621,
+        "se": 0.198,
+        "p": 0.4128,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1243,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 10.1983
+      },
+      "plus_comorbidity": {
+        "hr": 0.8488,
+        "lower": 0.5804,
+        "upper": 1.2412,
+        "log_hr": -0.164,
+        "se": 0.1939,
+        "p": 0.3978,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1163,
+        "ps_range": [
+          0.0763,
+          0.9792
+        ],
+        "weight_max": 3.8888
+      },
+      "without_teeth": {
+        "hr": 0.8215,
+        "lower": 0.5705,
+        "upper": 1.1829,
+        "log_hr": -0.1966,
+        "se": 0.186,
+        "p": 0.2906,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.097,
+        "ps_range": [
+          0.0996,
+          0.9778
+        ],
+        "weight_max": 3.6646
+      }
+    },
+    "preventive_visit_12m": {
+      "hr": 0.9524,
+      "lower": 0.7285,
+      "upper": 1.2452,
+      "log_hr": -0.0487,
+      "se": 0.1367,
+      "p": 0.7216,
+      "n": 1762,
+      "events": 449.0,
+      "exposed": 790,
+      "prevalence_weighted": 0.5592,
+      "max_abs_smd_before": 0.6975,
+      "max_abs_smd_after": 0.0356,
+      "ps_range": [
+        0.0202,
+        0.9189
+      ],
+      "weight_max": 4.2152,
+      "evalue": {
+        "estimate": 0.9524,
+        "lower": 0.7285,
+        "upper": 1.2452,
+        "rr": 0.9668,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.2228,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2548,
+      "no_survey_weights": {
+        "hr": 0.953,
+        "lower": 0.7527,
+        "upper": 1.2067,
+        "log_hr": -0.0481,
+        "se": 0.1204,
+        "p": 0.6893,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.4484,
+        "max_abs_smd_before": 0.7453,
+        "max_abs_smd_after": 0.0733,
+        "ps_range": [
+          0.0197,
+          0.9238
+        ],
+        "weight_max": 4.0449
+      },
+      "untruncated": {
+        "hr": 0.9596,
+        "lower": 0.7319,
+        "upper": 1.2581,
+        "log_hr": -0.0412,
+        "se": 0.1382,
+        "p": 0.7653,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0304,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 11.8937
+      },
+      "plus_comorbidity": {
+        "hr": 0.9585,
+        "lower": 0.7306,
+        "upper": 1.2574,
+        "log_hr": -0.0424,
+        "se": 0.1385,
+        "p": 0.7594,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0348,
+        "ps_range": [
+          0.0189,
+          0.9179
+        ],
+        "weight_max": 4.2921
+      },
+      "without_teeth": {
+        "hr": 0.8971,
+        "lower": 0.6934,
+        "upper": 1.1607,
+        "log_hr": -0.1086,
+        "se": 0.1314,
+        "p": 0.4088,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6471,
+        "max_abs_smd_after": 0.0301,
+        "ps_range": [
+          0.0407,
+          0.8999
+        ],
+        "weight_max": 3.8599
+      }
+    },
+    "treatment_visit_12m": {
+      "hr": 0.9842,
+      "lower": 0.6698,
+      "upper": 1.4461,
+      "log_hr": -0.0159,
+      "se": 0.1963,
+      "p": 0.9353,
+      "n": 1762,
+      "events": 449.0,
+      "exposed": 367,
+      "prevalence_weighted": 0.1894,
+      "max_abs_smd_before": 0.2315,
+      "max_abs_smd_after": 0.0471,
+      "ps_range": [
+        0.0391,
+        0.6293
+      ],
+      "weight_max": 1.5586,
+      "evalue": {
+        "estimate": 0.9842,
+        "lower": 0.6698,
+        "upper": 1.4461,
+        "rr": 0.989,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.1171,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2548,
+      "no_survey_weights": {
+        "hr": 0.856,
+        "lower": 0.6519,
+        "upper": 1.1242,
+        "log_hr": -0.1554,
+        "se": 0.139,
+        "p": 0.2635,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.2083,
+        "max_abs_smd_before": 0.2015,
+        "max_abs_smd_after": 0.0291,
+        "ps_range": [
+          0.0593,
+          0.5111
+        ],
+        "weight_max": 1.5366
+      },
+      "untruncated": {
+        "hr": 1.0015,
+        "lower": 0.6758,
+        "upper": 1.484,
+        "log_hr": 0.0015,
+        "se": 0.2007,
+        "p": 0.9942,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0427,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 2.0125
+      },
+      "plus_comorbidity": {
+        "hr": 0.9673,
+        "lower": 0.6595,
+        "upper": 1.4188,
+        "log_hr": -0.0333,
+        "se": 0.1954,
+        "p": 0.8649,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0524,
+        "ps_range": [
+          0.041,
+          0.6247
+        ],
+        "weight_max": 1.5726
+      },
+      "without_teeth": {
+        "hr": 1.002,
+        "lower": 0.6865,
+        "upper": 1.4625,
+        "log_hr": 0.002,
+        "se": 0.1929,
+        "p": 0.9919,
+        "n": 1762,
+        "events": 449.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0464,
+        "ps_range": [
+          0.0437,
+          0.5678
+        ],
+        "weight_max": 1.5033
+      }
+    },
+    "interdental_any": {
+      "hr": 0.8754,
+      "lower": 0.6299,
+      "upper": 1.2167,
+      "log_hr": -0.133,
+      "se": 0.1679,
+      "p": 0.4283,
+      "n": 1760,
+      "events": 448.0,
+      "exposed": 1163,
+      "prevalence_weighted": 0.7343,
+      "max_abs_smd_before": 0.7623,
+      "max_abs_smd_after": 0.0471,
+      "ps_range": [
+        0.0666,
+        0.9681
+      ],
+      "weight_max": 3.1462,
+      "evalue": {
+        "estimate": 0.8754,
+        "lower": 0.6299,
+        "upper": 1.2167,
+        "rr": 0.9119,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.422,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2545,
+      "no_survey_weights": {
+        "hr": 0.8686,
+        "lower": 0.6589,
+        "upper": 1.145,
+        "log_hr": -0.1409,
+        "se": 0.141,
+        "p": 0.3175,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.6608,
+        "max_abs_smd_before": 0.8623,
+        "max_abs_smd_after": 0.0328,
+        "ps_range": [
+          0.0722,
+          0.9686
+        ],
+        "weight_max": 3.8089
+      },
+      "untruncated": {
+        "hr": 0.8966,
+        "lower": 0.6409,
+        "upper": 1.2544,
+        "log_hr": -0.1091,
+        "se": 0.1713,
+        "p": 0.5242,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0676,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 5.5979
+      },
+      "plus_comorbidity": {
+        "hr": 0.8847,
+        "lower": 0.6367,
+        "upper": 1.2294,
+        "log_hr": -0.1225,
+        "se": 0.1679,
+        "p": 0.4656,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0678,
+        "ps_range": [
+          0.0644,
+          0.9674
+        ],
+        "weight_max": 3.3105
+      },
+      "without_teeth": {
+        "hr": 0.844,
+        "lower": 0.6196,
+        "upper": 1.1497,
+        "log_hr": -0.1696,
+        "se": 0.1577,
+        "p": 0.2822,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.4284,
+        "max_abs_smd_after": 0.071,
+        "ps_range": [
+          0.1786,
+          0.9576
+        ],
+        "weight_max": 2.4604
+      }
+    },
+    "interdental_daily": {
+      "hr": 0.7686,
+      "lower": 0.5545,
+      "upper": 1.0654,
+      "log_hr": -0.2631,
+      "se": 0.1666,
+      "p": 0.1142,
+      "n": 1760,
+      "events": 448.0,
+      "exposed": 700,
+      "prevalence_weighted": 0.4334,
+      "max_abs_smd_before": 0.3692,
+      "max_abs_smd_after": 0.0343,
+      "ps_range": [
+        0.0218,
+        0.8427
+      ],
+      "weight_max": 2.6178,
+      "evalue": {
+        "estimate": 0.7686,
+        "lower": 0.5545,
+        "upper": 1.0654,
+        "rr": 0.8334,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.6897,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2545,
+      "no_survey_weights": {
+        "hr": 0.7456,
+        "lower": 0.5507,
+        "upper": 1.0096,
+        "log_hr": -0.2935,
+        "se": 0.1546,
+        "p": 0.0577,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.3977,
+        "max_abs_smd_before": 0.5327,
+        "max_abs_smd_after": 0.0683,
+        "ps_range": [
+          0.0281,
+          0.8187
+        ],
+        "weight_max": 2.5119
+      },
+      "untruncated": {
+        "hr": 0.7893,
+        "lower": 0.5631,
+        "upper": 1.1065,
+        "log_hr": -0.2366,
+        "se": 0.1723,
+        "p": 0.1698,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0221,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 6.7284
+      },
+      "plus_comorbidity": {
+        "hr": 0.772,
+        "lower": 0.5549,
+        "upper": 1.0741,
+        "log_hr": -0.2588,
+        "se": 0.1685,
+        "p": 0.1246,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0287,
+        "ps_range": [
+          0.0217,
+          0.8517
+        ],
+        "weight_max": 2.9064
+      },
+      "without_teeth": {
+        "hr": 0.7375,
+        "lower": 0.5343,
+        "upper": 1.0178,
+        "log_hr": -0.3046,
+        "se": 0.1644,
+        "p": 0.0639,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.2895,
+        "max_abs_smd_after": 0.0143,
+        "ps_range": [
+          0.0476,
+          0.776
+        ],
+        "weight_max": 2.4317
+      }
+    },
+    "mouthwash_any": {
+      "hr": 0.9469,
+      "lower": 0.7565,
+      "upper": 1.1851,
+      "log_hr": -0.0546,
+      "se": 0.1145,
+      "p": 0.6336,
+      "n": 1760,
+      "events": 448.0,
+      "exposed": 1013,
+      "prevalence_weighted": 0.5262,
+      "max_abs_smd_before": 0.1914,
+      "max_abs_smd_after": 0.0102,
+      "ps_range": [
+        0.2849,
+        0.9029
+      ],
+      "weight_max": 2.5147,
+      "evalue": {
+        "estimate": 0.9469,
+        "lower": 0.7565,
+        "upper": 1.1851,
+        "rr": 0.9629,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.2387,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2545,
+      "no_survey_weights": {
+        "hr": 0.9789,
+        "lower": 0.787,
+        "upper": 1.2176,
+        "log_hr": -0.0213,
+        "se": 0.1113,
+        "p": 0.8482,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5756,
+        "max_abs_smd_before": 0.4142,
+        "max_abs_smd_after": 0.0125,
+        "ps_range": [
+          0.3223,
+          0.8753
+        ],
+        "weight_max": 2.1597
+      },
+      "untruncated": {
+        "hr": 0.946,
+        "lower": 0.7559,
+        "upper": 1.184,
+        "log_hr": -0.0555,
+        "se": 0.1145,
+        "p": 0.6279,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0154,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 4.8789
+      },
+      "plus_comorbidity": {
+        "hr": 0.9383,
+        "lower": 0.7493,
+        "upper": 1.1749,
+        "log_hr": -0.0637,
+        "se": 0.1148,
+        "p": 0.5787,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0099,
+        "ps_range": [
+          0.2741,
+          0.9179
+        ],
+        "weight_max": 2.6296
+      },
+      "without_teeth": {
+        "hr": 0.9546,
+        "lower": 0.763,
+        "upper": 1.1942,
+        "log_hr": -0.0465,
+        "se": 0.1143,
+        "p": 0.6841,
+        "n": 1760,
+        "events": 448.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0118,
+        "ps_range": [
+          0.2995,
+          0.9026
+        ],
+        "weight_max": 2.588
+      }
+    },
+    "oral_cancer_exam": {
+      "hr": 0.9078,
+      "lower": 0.716,
+      "upper": 1.1509,
+      "log_hr": -0.0968,
+      "se": 0.1211,
+      "p": 0.4242,
+      "n": 1731,
+      "events": 437.0,
+      "exposed": 629,
+      "prevalence_weighted": 0.4801,
+      "max_abs_smd_before": 0.4815,
+      "max_abs_smd_after": 0.0541,
+      "ps_range": [
+        0.0106,
+        0.8725
+      ],
+      "weight_max": 3.5171,
+      "evalue": {
+        "estimate": 0.9078,
+        "lower": 0.716,
+        "upper": 1.1509,
+        "rr": 0.9351,
+        "rr_ci_limit": 1.0,
+        "evalue_point": 1.3417,
+        "evalue_ci": 1.0,
+        "rare": false
+      },
+      "cumulative_mortality": 0.2525,
+      "no_survey_weights": {
+        "hr": 0.954,
+        "lower": 0.7646,
+        "upper": 1.1903,
+        "log_hr": -0.0471,
+        "se": 0.1129,
+        "p": 0.6766,
+        "n": 1731,
+        "events": 437.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.3634,
+        "max_abs_smd_before": 0.5873,
+        "max_abs_smd_after": 0.1174,
+        "ps_range": [
+          0.0059,
+          0.8551
+        ],
+        "weight_max": 3.247
+      },
+      "untruncated": {
+        "hr": 0.9181,
+        "lower": 0.7222,
+        "upper": 1.1673,
+        "log_hr": -0.0854,
+        "se": 0.1225,
+        "p": 0.4858,
+        "n": 1731,
+        "events": 437.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0461,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 13.6662
+      },
+      "plus_comorbidity": {
+        "hr": 0.9055,
+        "lower": 0.7148,
+        "upper": 1.1472,
+        "log_hr": -0.0992,
+        "se": 0.1207,
+        "p": 0.411,
+        "n": 1731,
+        "events": 437.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0531,
+        "ps_range": [
+          0.0119,
+          0.8615
+        ],
+        "weight_max": 3.6319
+      },
+      "without_teeth": {
+        "hr": 0.901,
+        "lower": 0.714,
+        "upper": 1.1369,
+        "log_hr": -0.1043,
+        "se": 0.1187,
+        "p": 0.3796,
+        "n": 1731,
+        "events": 437.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.054,
+        "ps_range": [
+          0.0129,
+          0.8443
+        ],
+        "weight_max": 3.4771
+      }
+    }
+  },
+  "note": "Stabilised ATE weights (1st/99th percentile truncation) x NHANES MEC weight; robust variance clustered on stratum-PSU"
+}

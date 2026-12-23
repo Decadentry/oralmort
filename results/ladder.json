@@ -1,0 +1,471 @@
+{
+  "levels": {
+    "L0_crude": [],
+    "L1_age_sex": [
+      "age",
+      "age2",
+      "male"
+    ],
+    "L2_socioeconomic": [
+      "ethnicity",
+      "education",
+      "pir",
+      "lives_alone",
+      "insured",
+      "cycle"
+    ],
+    "L3_behaviours": [
+      "smoking",
+      "current_drinker",
+      "bmi",
+      "recreational_activity"
+    ],
+    "L4_health_paperlike": [
+      "self_rated_health",
+      "depression",
+      "teeth"
+    ],
+    "L5_comorbidity": [
+      "diabetes",
+      "cvd",
+      "cancer",
+      "copd"
+    ]
+  },
+  "results": {
+    "visit_12m": {
+      "L0_crude": {
+        "hr": 0.6596,
+        "lower": 0.5025,
+        "upper": 0.8658,
+        "log_hr": -0.4161,
+        "se": 0.1388,
+        "p": 0.0027,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L1_age_sex": {
+        "hr": 0.6387,
+        "lower": 0.4892,
+        "upper": 0.8338,
+        "log_hr": -0.4484,
+        "se": 0.136,
+        "p": 0.001,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L2_socioeconomic": {
+        "hr": 0.6646,
+        "lower": 0.481,
+        "upper": 0.9182,
+        "log_hr": -0.4086,
+        "se": 0.1649,
+        "p": 0.0132,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L3_behaviours": {
+        "hr": 0.7855,
+        "lower": 0.5694,
+        "upper": 1.0836,
+        "log_hr": -0.2415,
+        "se": 0.1642,
+        "p": 0.1413,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.9202,
+        "lower": 0.6524,
+        "upper": 1.2978,
+        "log_hr": -0.0832,
+        "se": 0.1754,
+        "p": 0.6354,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.9408,
+        "lower": 0.666,
+        "upper": 1.3289,
+        "log_hr": -0.061,
+        "se": 0.1762,
+        "p": 0.7291,
+        "n": 1762,
+        "events": 449.0
+      }
+    },
+    "preventive_visit_12m": {
+      "L0_crude": {
+        "hr": 0.71,
+        "lower": 0.565,
+        "upper": 0.8921,
+        "log_hr": -0.3425,
+        "se": 0.1165,
+        "p": 0.0033,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L1_age_sex": {
+        "hr": 0.6629,
+        "lower": 0.5322,
+        "upper": 0.8257,
+        "log_hr": -0.4111,
+        "se": 0.112,
+        "p": 0.0002,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L2_socioeconomic": {
+        "hr": 0.682,
+        "lower": 0.5299,
+        "upper": 0.8777,
+        "log_hr": -0.3827,
+        "se": 0.1287,
+        "p": 0.0029,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L3_behaviours": {
+        "hr": 0.7787,
+        "lower": 0.5952,
+        "upper": 1.0186,
+        "log_hr": -0.2502,
+        "se": 0.1371,
+        "p": 0.0679,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.9026,
+        "lower": 0.6597,
+        "upper": 1.2349,
+        "log_hr": -0.1025,
+        "se": 0.16,
+        "p": 0.5216,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.9199,
+        "lower": 0.6723,
+        "upper": 1.2586,
+        "log_hr": -0.0835,
+        "se": 0.16,
+        "p": 0.6015,
+        "n": 1762,
+        "events": 449.0
+      }
+    },
+    "treatment_visit_12m": {
+      "L0_crude": {
+        "hr": 0.9296,
+        "lower": 0.6628,
+        "upper": 1.3038,
+        "log_hr": -0.073,
+        "se": 0.1726,
+        "p": 0.6723,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L1_age_sex": {
+        "hr": 1.0234,
+        "lower": 0.745,
+        "upper": 1.406,
+        "log_hr": 0.0232,
+        "se": 0.162,
+        "p": 0.8863,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L2_socioeconomic": {
+        "hr": 1.0068,
+        "lower": 0.7248,
+        "upper": 1.3984,
+        "log_hr": 0.0068,
+        "se": 0.1676,
+        "p": 0.9679,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L3_behaviours": {
+        "hr": 1.0261,
+        "lower": 0.7303,
+        "upper": 1.4419,
+        "log_hr": 0.0258,
+        "se": 0.1736,
+        "p": 0.8818,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L4_health_paperlike": {
+        "hr": 1.0112,
+        "lower": 0.715,
+        "upper": 1.43,
+        "log_hr": 0.0111,
+        "se": 0.1768,
+        "p": 0.9499,
+        "n": 1762,
+        "events": 449.0
+      },
+      "L5_comorbidity": {
+        "hr": 1.009,
+        "lower": 0.7263,
+        "upper": 1.4019,
+        "log_hr": 0.009,
+        "se": 0.1678,
+        "p": 0.9573,
+        "n": 1762,
+        "events": 449.0
+      }
+    },
+    "interdental_any": {
+      "L0_crude": {
+        "hr": 0.5738,
+        "lower": 0.4488,
+        "upper": 0.7336,
+        "log_hr": -0.5554,
+        "se": 0.1254,
+        "p": 0.0,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L1_age_sex": {
+        "hr": 0.6256,
+        "lower": 0.4942,
+        "upper": 0.7918,
+        "log_hr": -0.4691,
+        "se": 0.1202,
+        "p": 0.0001,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L2_socioeconomic": {
+        "hr": 0.6472,
+        "lower": 0.5087,
+        "upper": 0.8235,
+        "log_hr": -0.4351,
+        "se": 0.1229,
+        "p": 0.0004,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L3_behaviours": {
+        "hr": 0.7555,
+        "lower": 0.5864,
+        "upper": 0.9734,
+        "log_hr": -0.2804,
+        "se": 0.1293,
+        "p": 0.0301,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.8608,
+        "lower": 0.6596,
+        "upper": 1.1234,
+        "log_hr": -0.1499,
+        "se": 0.1359,
+        "p": 0.2698,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.8657,
+        "lower": 0.6608,
+        "upper": 1.1343,
+        "log_hr": -0.1442,
+        "se": 0.1378,
+        "p": 0.2956,
+        "n": 1760,
+        "events": 448.0
+      }
+    },
+    "interdental_daily": {
+      "L0_crude": {
+        "hr": 0.6487,
+        "lower": 0.4735,
+        "upper": 0.8887,
+        "log_hr": -0.4327,
+        "se": 0.1606,
+        "p": 0.0071,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L1_age_sex": {
+        "hr": 0.6323,
+        "lower": 0.4834,
+        "upper": 0.8271,
+        "log_hr": -0.4584,
+        "se": 0.137,
+        "p": 0.0008,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L2_socioeconomic": {
+        "hr": 0.6526,
+        "lower": 0.4986,
+        "upper": 0.854,
+        "log_hr": -0.4268,
+        "se": 0.1373,
+        "p": 0.0019,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L3_behaviours": {
+        "hr": 0.7104,
+        "lower": 0.5341,
+        "upper": 0.945,
+        "log_hr": -0.3419,
+        "se": 0.1456,
+        "p": 0.0188,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.7794,
+        "lower": 0.5845,
+        "upper": 1.0393,
+        "log_hr": -0.2493,
+        "se": 0.1468,
+        "p": 0.0896,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.7792,
+        "lower": 0.5846,
+        "upper": 1.0385,
+        "log_hr": -0.2495,
+        "se": 0.1466,
+        "p": 0.0887,
+        "n": 1760,
+        "events": 448.0
+      }
+    },
+    "mouthwash_any": {
+      "L0_crude": {
+        "hr": 1.0391,
+        "lower": 0.8296,
+        "upper": 1.3016,
+        "log_hr": 0.0384,
+        "se": 0.1149,
+        "p": 0.7383,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L1_age_sex": {
+        "hr": 1.0468,
+        "lower": 0.8132,
+        "upper": 1.3475,
+        "log_hr": 0.0457,
+        "se": 0.1288,
+        "p": 0.7228,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L2_socioeconomic": {
+        "hr": 1.0096,
+        "lower": 0.7874,
+        "upper": 1.2946,
+        "log_hr": 0.0096,
+        "se": 0.1268,
+        "p": 0.9399,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L3_behaviours": {
+        "hr": 0.9552,
+        "lower": 0.7493,
+        "upper": 1.2175,
+        "log_hr": -0.0459,
+        "se": 0.1238,
+        "p": 0.711,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.9159,
+        "lower": 0.717,
+        "upper": 1.1699,
+        "log_hr": -0.0879,
+        "se": 0.1249,
+        "p": 0.4817,
+        "n": 1760,
+        "events": 448.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.9005,
+        "lower": 0.7044,
+        "upper": 1.1512,
+        "log_hr": -0.1048,
+        "se": 0.1253,
+        "p": 0.403,
+        "n": 1760,
+        "events": 448.0
+      }
+    },
+    "oral_cancer_exam": {
+      "L0_crude": {
+        "hr": 0.6535,
+        "lower": 0.5144,
+        "upper": 0.8301,
+        "log_hr": -0.4254,
+        "se": 0.1221,
+        "p": 0.0005,
+        "n": 1731,
+        "events": 437.0
+      },
+      "L1_age_sex": {
+        "hr": 0.7941,
+        "lower": 0.6149,
+        "upper": 1.0254,
+        "log_hr": -0.2306,
+        "se": 0.1305,
+        "p": 0.0772,
+        "n": 1731,
+        "events": 437.0
+      },
+      "L2_socioeconomic": {
+        "hr": 0.8217,
+        "lower": 0.6273,
+        "upper": 1.0763,
+        "log_hr": -0.1964,
+        "se": 0.1377,
+        "p": 0.1539,
+        "n": 1731,
+        "events": 437.0
+      },
+      "L3_behaviours": {
+        "hr": 0.8913,
+        "lower": 0.6749,
+        "upper": 1.177,
+        "log_hr": -0.1151,
+        "se": 0.1419,
+        "p": 0.4171,
+        "n": 1731,
+        "events": 437.0
+      },
+      "L4_health_paperlike": {
+        "hr": 0.8806,
+        "lower": 0.6565,
+        "upper": 1.1813,
+        "log_hr": -0.1271,
+        "se": 0.1499,
+        "p": 0.3964,
+        "n": 1731,
+        "events": 437.0
+      },
+      "L5_comorbidity": {
+        "hr": 0.8876,
+        "lower": 0.6578,
+        "upper": 1.1976,
+        "log_hr": -0.1192,
+        "se": 0.1529,
+        "p": 0.4353,
+        "n": 1731,
+        "events": 437.0
+      }
+    }
+  }
+}

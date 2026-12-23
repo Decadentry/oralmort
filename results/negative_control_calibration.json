@@ -1,0 +1,94 @@
+{
+  "method": "ratio of IPW HRs (practice / oral cancer exam), same participants and covariates; stratified PSU bootstrap (percentile CI); assumes similar confounding for both exposures (heuristic, not a formal correction). The negative control is correlated with the practices (phi), so ratios for visit exposures are not informative.",
+  "B": 200,
+  "seed": 20261223,
+  "results": {
+    "visit_12m": {
+      "ratio": 0.9144,
+      "lower": 0.7144,
+      "upper": 1.1661,
+      "boot_reps": 200
+    },
+    "preventive_visit_12m": {
+      "ratio": 1.0304,
+      "lower": 0.8231,
+      "upper": 1.2686,
+      "boot_reps": 200
+    },
+    "treatment_visit_12m": {
+      "ratio": 1.1054,
+      "lower": 0.7666,
+      "upper": 1.4443,
+      "boot_reps": 200
+    },
+    "interdental_any": {
+      "ratio": 0.9863,
+      "lower": 0.7518,
+      "upper": 1.2506,
+      "boot_reps": 200
+    },
+    "interdental_daily": {
+      "ratio": 0.8577,
+      "lower": 0.6368,
+      "upper": 1.1098,
+      "boot_reps": 200
+    },
+    "mouthwash_any": {
+      "ratio": 1.0357,
+      "lower": 0.7847,
+      "upper": 1.2638,
+      "boot_reps": 200
+    }
+  },
+  "phi": {
+    "visit_12m": {
+      "phi": 0.2805,
+      "exam_prevalence_if_exposed": 0.4582,
+      "exam_prevalence_if_unexposed": 0.1713
+    },
+    "preventive_visit_12m": {
+      "phi": 0.3369,
+      "exam_prevalence_if_exposed": 0.5423,
+      "exam_prevalence_if_unexposed": 0.2166
+    },
+    "treatment_visit_12m": {
+      "phi": -0.0863,
+      "exam_prevalence_if_exposed": 0.2817,
+      "exam_prevalence_if_unexposed": 0.3844
+    },
+    "interdental_any": {
+      "phi": 0.235,
+      "exam_prevalence_if_exposed": 0.4445,
+      "exam_prevalence_if_unexposed": 0.2055
+    },
+    "interdental_daily": {
+      "phi": 0.1875,
+      "exam_prevalence_if_exposed": 0.4746,
+      "exam_prevalence_if_unexposed": 0.2904
+    },
+    "mouthwash_any": {
+      "phi": -0.0422,
+      "exam_prevalence_if_exposed": 0.3464,
+      "exam_prevalence_if_unexposed": 0.3874
+    }
+  },
+  "negative_control_hr_adjusted_for_visit_12m": {
+    "hr": 0.9107,
+    "lower": 0.712,
+    "upper": 1.1648,
+    "log_hr": -0.0936,
+    "se": 0.1256,
+    "p": 0.4562,
+    "n": 1731,
+    "events": 437.0,
+    "exposed": 629,
+    "prevalence_weighted": 0.4801,
+    "max_abs_smd_before": 0.5888,
+    "max_abs_smd_after": 0.06,
+    "ps_range": [
+      0.0072,
+      0.8882
+    ],
+    "weight_max": 4.1332
+  }
+}

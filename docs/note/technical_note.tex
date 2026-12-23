@@ -1,0 +1,151 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs,graphicx,amsmath,orcidlink}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\setlength{\parskip}{3pt}
+\title{\textbf{oralmort}: oral-health practices and mortality with inverse probability weighting, negative controls and E-values.\\
+\large Technical note, software version 1.0.0}
+\author{Hossein Boustani Hezarani\,\orcidlink{0009-0007-8481-0498}\\ Decadentry\\ \small Research and education use only. Not a medical device.}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent Wang et al.\ (J Dent 2026) reported lower all-cause mortality among Japanese adults aged 65+ who used interdental
+cleaners (HR 0.89, 95\% CI 0.80--0.99) or tongue cleaners (HR 0.77, 0.68--0.87) \citep{wang2026}. Associations between routine
+health practices and mortality are prone to healthy-user confounding \citep{shrank2011}. \texttt{oralmort} is an open Python
+package for this design (stabilised inverse probability weights with balance diagnostics, weighted Cox models with
+cluster-robust variance, E-values, and power for effect modification) together with an independent analysis of the same
+question in public US data: 1,762 dentate NHANES 2011--2014 participants aged 65+ followed for death to 2019 (449 deaths).
+Crude hazard ratios were strongly protective (interdental cleaning 0.57, past-year dental visit 0.66) and moved towards 1
+with adjustment; a negative-control exposure, ever having had an oral cancer examination, showed the same crude pattern
+(0.65). After weighting, no practice had a CI excluding 1; the lowest estimate was daily interdental cleaning (0.77,
+0.55--1.07). E-values for the published estimates are 1.92 (tongue cleaner) and 1.50 (interdental cleaner), with CI limits
+1.56 and 1.11. In a cohort of the JAGES size, power to detect a ratio of HRs of 0.8 between moderator levels is 0.17--0.38.
+\end{abstract}
+
+\section{Background}
+The JAGES analysis used inverse-probability-weighted Cox models for seven routine practices in 9,676 functionally
+independent, dentate adults and found no significant effect modification across 12 moderators \citep{wang2026}. People who
+clean between their teeth or see a dentist regularly differ from those who do not in many health-related ways, so
+residual confounding is the main threat. Negative controls \citep{lipsitch2010} and E-values \citep{vanderweele2017} are simple
+ways to show how much such bias could matter. The JAGES data are not public; this note therefore does not re-analyse them.
+
+\section{Methods}
+\textbf{Software.} \texttt{oralmort} (MIT licence) implements stabilised ATE weights from a logistic propensity model with
+optional percentile truncation \citep{cole2008,austin2015}, standardised mean differences, weighted Cox models with robust
+variance clustered on survey PSUs (via \texttt{lifelines} \citep{lifelines}), E-values for HRs with the rare-outcome or
+common-outcome (square-root) conversion \citep{vanderweele2017,vanderweele2020}, the bounding factor, and an analytic Wald-test
+power calculation for a ratio of HRs across a binary moderator, $\operatorname{var}\{\log(\mathrm{HR}_1/\mathrm{HR}_0)\}\approx
+\sum_{ij}1/d_{ij}$ over the four exposure-by-moderator cells of expected deaths. A command-line interface exposes
+\texttt{evalue}, \texttt{bias} (estimate after an unmeasured confounder with given risk ratios with exposure and outcome, via
+the bounding factor $B=RR_{UD}RR_{EU}/(RR_{UD}+RR_{EU}-1)$), \texttt{power} and \texttt{cohort}; for example
+\texttt{oralmort evalue --hr 0.77 --lower 0.68 --upper 0.87}. Related software exists in R (EValue, WeightIt, survey);
+\texttt{oralmort} was not cross-checked against them, but its E-values reproduce published worked examples. 33 unit tests cover known E-values, recovery of a simulated
+null effect under confounding, power versus simulation and input validation.
+
+\textbf{Data.} NHANES 2011--2014 (public domain) linked to the NCHS public-use mortality files \citep{nchs} (follow-up to 31 December
+2019). Participants aged 65+ (age top-coded at 80) who were examined, eligible for linkage, had a complete dentition
+examination with at least one permanent tooth and answered the last-visit question were included (flow: 19,931
+participants; 2,556 aged 65+; 2,431 examined; 2,428 eligible for linkage; 2,426 with follow-up; 2,253 with a complete
+dentition examination; 1,763 dentate; 1,762 analysed). Practices: dental visit in
+the past 12 months; such a visit for a check-up (preventive) or for a problem or treatment; interdental cleaning on $\geq$1 or
+on all 7 of the past 7 days; mouthwash for a dental problem on $\geq$1 day. Tongue cleaning, toothpaste use and brushing
+frequency are not asked of adults in these cycles. Negative-control exposure: ever having had an oral cancer examination.
+It marks contact with dental and medical care and health-conscious behaviour; a direct effect on all-cause death over
+6--8 years through early detection of oral cancer is implausible because oral cancer causes a very small share of deaths
+in this age group. It is, however, partly downstream of dental visits (see Results).
+
+\textbf{Analysis.} Exposure-specific propensity models included age, age squared, sex, race/ethnicity, education,
+income-to-poverty ratio, living alone, insurance, cycle, smoking, current drinking, BMI, recreational activity, self-rated
+health, depression (PHQ-9 $\geq$10) and number of teeth; weights were truncated at the 1st/99th percentiles and multiplied
+by the MEC weight (two-year weights halved for the four combined years). Variance: robust sandwich estimator clustered on
+the 2--3 PSUs nested in each stratum, treating the weights as known (usually conservative for IPW \citep{austin2015});
+strata are not used as such. Follow-up started at the examination. Missing covariates were handled with missing-indicator levels (and
+median plus indicator for continuous variables). Additional analyses: an adjustment ladder; cause-specific hazards; the ratio
+of each practice's HR to the negative-control HR on the same participants with a stratified PSU bootstrap (PSUs resampled
+within strata, no rescaling for the small number of PSUs, 200 replicates, percentile CI);
+effect modification by 12 moderators (Holm correction); power for a JAGES-sized cohort (cumulative mortality 10.8\% from
+17.3 deaths per 1,000 person-years over 6.6 years); and sensitivity analyses (complete case, untruncated weights, no survey
+weights, without teeth, plus comorbidity, age 60+, follow-up from the interview).
+
+\section{Results}
+The cohort had 1,762 participants, 449 deaths and 41.7 deaths per 1,000 person-years (median follow-up 76 months).
+Table~\ref{tab:main} and Figure~\ref{fig:forest} give the main estimates. After weighting the largest standardised mean
+difference was 0.11 (past-year visit) and at most 0.05 for the other exposures (maximum standardised differences before and after weighting for every exposure are in \texttt{results/ipw\_main.json}). Crude associations moved towards 1 along the adjustment ladder: interdental cleaning
+0.57 crude to 0.86 with the full covariate set, a past-year visit 0.66 to 0.92, and the negative control 0.65 to 0.88. The
+negative-control exposure was correlated with the practices (phi 0.28 with a past-year visit; 46\% vs 17\% had an exam),
+and ratios of practice HRs to its HR were 0.86--1.11 with bootstrap CIs including 1. Daily interdental cleaning had an HR of
+0.77 (0.55--1.07); in the age 60+ cohort (which contains the primary cohort) it was 0.70 (0.51--0.96), the only CI
+excluding 1 among about 50 sensitivity estimates for seven exposures, so it should not be over-read. Complete-case,
+untruncated, without-teeth, comorbidity-adjusted and interview-start estimates were similar. No moderator passed Holm
+correction. Cause-specific estimates were imprecise (35 respiratory, 13 injury deaths).
+
+\begin{table}[t]\centering\small
+\caption{Hazard ratios for all-cause death, NHANES 2011--2014, dentate adults 65+ (n 1,762, 449 deaths). E-values use the
+common-outcome conversion (cumulative mortality about 25\%).}\label{tab:main}
+\begin{tabular}{p{5.4cm}ccc}\toprule
+Exposure (weighted prevalence) & Crude HR (95\% CI) & IPW HR (95\% CI) & E-value point / CI \\ \midrule
+Dental visit, past 12 months (75.9\%) & 0.66 (0.50--0.87) & 0.84 (0.57--1.23) & 1.51 / 1.00 \\
+Preventive visit, 12 months (55.9\%) & 0.71 (0.56--0.89) & 0.95 (0.73--1.25) & 1.22 / 1.00 \\
+Problem/treatment visit, 12 months (18.9\%) & 0.93 (0.66--1.30) & 0.98 (0.67--1.45) & 1.12 / 1.00 \\
+Interdental cleaning $\geq$1 day/week (73.4\%) & 0.57 (0.45--0.73) & 0.88 (0.63--1.22) & 1.42 / 1.00 \\
+Interdental cleaning 7 days/week (43.3\%) & 0.65 (0.47--0.89) & 0.77 (0.55--1.07) & 1.69 / 1.00 \\
+Mouthwash for a dental problem (52.6\%) & 1.04 (0.83--1.30) & 0.95 (0.76--1.19) & 1.24 / 1.00 \\
+\emph{Negative control:} oral cancer exam ever (48.0\%) & 0.65 (0.51--0.83) & 0.91 (0.72--1.15) & 1.34 / 1.00 \\ \bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.62\linewidth]{fig/ipw_forest.png}
+\caption{IPW hazard ratios (95\% CI). Red: negative-control exposure.}\label{fig:forest}
+\end{figure}
+
+\textbf{Published estimates.} With the rare-outcome approach (6-year mortality about 11\%), the E-values of the JAGES HRs
+are 1.92 (CI limit 1.56) for tongue cleaners and 1.50 (1.11) for interdental cleaners. In a JAGES-sized cohort with an HR
+of 0.8 in the reference level, power to detect a ratio of HRs of 0.8 was 0.17--0.38 and of 0.7 was 0.32--0.73 across the
+exposure and moderator splits assumed (20/50\%); 80\% power required ratios of about 0.51--0.68.
+
+\section{Discussion and limitations}
+Where the practices overlap, the NHANES results are in line with JAGES: no clear association for dental visits or
+mouthwash, and a protective direction for interdental cleaning (daily use) with wider CIs. The NHANES population is
+sicker (41.7 vs 17.3 deaths per 1,000 person-years), the questions differ, and tongue cleaning could not be studied, so the
+results neither confirm nor contradict the published estimates. The crude negative-control association shows that
+confounding by health-care contact can produce crude HRs of the size seen for the practices; after weighting the
+negative-control HR is compatible with no residual confounding, and the ratio method is a heuristic that assumes similar
+confounding for both exposures. Oral cancer exams happen mostly at dental visits, so the ratios for visit exposures are not
+informative. The power calculation is a large-sample approximation that ignores the design effect of weighting, and the
+JAGES exposure prevalences are not available to us; it shows that a non-significant moderator test is the likely result
+for moderate effect modification, not that modification is absent. Other limitations: self-reported practices at one
+time point, age top-coding at 80, missing-indicator handling, the number of teeth as a possible mediator (a sensitivity
+analysis without it is reported), effect-modification models reusing the overall weights and no formal test of
+proportional hazards in the weighted models.
+
+\section{Availability}
+Code, tests, results files and this note: \url{https://github.com/Decadentry/oralmort} (MIT licence); archived software
+version: \href{https://doi.org/10.5281/zenodo.XXXXXXX}{doi:10.5281/zenodo.XXXXXXX}. Data are downloaded from NCHS by a
+script and are not redistributed. The source study's authors were not involved and have not reviewed this work.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{wang2026} Wang K, Matsuyama Y, Kiuchi S, Kusama T, Ho DSM, Aida J. Routine oral health practices and all-cause
+mortality among older Japanese adults: a 6-year cohort study. \emph{J Dent} 2026;172:106789. doi:10.1016/j.jdent.2026.106789.
+\bibitem{shrank2011} Shrank WH, Patrick AR, Brookhart MA. Healthy user and related biases in observational studies of
+preventive interventions: a primer for physicians. \emph{J Gen Intern Med} 2011;26:546--550. doi:10.1007/s11606-010-1609-1.
+\bibitem{lipsitch2010} Lipsitch M, Tchetgen Tchetgen E, Cohen T. Negative controls: a tool for detecting confounding and
+bias in observational studies. \emph{Epidemiology} 2010;21:383--388. doi:10.1097/EDE.0b013e3181d61eeb.
+\bibitem{vanderweele2017} VanderWeele TJ, Ding P. Sensitivity analysis in observational research: introducing the E-value.
+\emph{Ann Intern Med} 2017;167:268--274. doi:10.7326/M16-2607.
+\bibitem{vanderweele2020} VanderWeele TJ. Optimal approximate conversions of odds ratios and hazard ratios to risk ratios.
+\emph{Biometrics} 2020;76:746--752. doi:10.1111/biom.13197.
+\bibitem{cole2008} Cole SR, Hern\'an MA. Constructing inverse probability weights for marginal structural models.
+\emph{Am J Epidemiol} 2008;168:656--664. doi:10.1093/aje/kwn164.
+\bibitem{austin2015} Austin PC, Stuart EA. Moving towards best practice when using inverse probability of treatment
+weighting (IPTW) using the propensity score to estimate causal treatment effects in observational studies. \emph{Stat Med}
+2015;34:3661--3679. doi:10.1002/sim.6607.
+\bibitem{lifelines} Davidson-Pilon C. lifelines: survival analysis in Python. \emph{J Open Source Softw} 2019;4(40):1317.
+doi:10.21105/joss.01317.
+\bibitem{nchs} National Center for Health Statistics. NHANES 2011--2014 public-use data files and 2019 Public-Use Linked
+Mortality Files. Hyattsville, MD: CDC. \url{https://www.cdc.gov/nchs/data-linkage/mortality-public.htm}.
+\end{thebibliography}
+\end{document}

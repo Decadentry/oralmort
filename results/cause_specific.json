@@ -1,0 +1,706 @@
+{
+  "groups": {
+    "cardiovascular": [
+      1,
+      5
+    ],
+    "cancer": [
+      2
+    ],
+    "respiratory_incl_pneumonia": [
+      3,
+      8
+    ],
+    "unintentional_injury": [
+      4
+    ],
+    "other_causes": [
+      6,
+      7,
+      9,
+      10
+    ]
+  },
+  "results": {
+    "visit_12m": {
+      "cardiovascular": {
+        "hr": 0.8239,
+        "lower": 0.5478,
+        "upper": 1.2391,
+        "log_hr": -0.1937,
+        "se": 0.2082,
+        "p": 0.3522,
+        "n": 1762,
+        "events": 160.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1122,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 3.8392
+      },
+      "cancer": {
+        "hr": 0.7284,
+        "lower": 0.3292,
+        "upper": 1.6113,
+        "log_hr": -0.317,
+        "se": 0.4051,
+        "p": 0.434,
+        "n": 1762,
+        "events": 101.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1122,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 3.8392
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 1.5296,
+        "lower": 0.5186,
+        "upper": 4.5118,
+        "log_hr": 0.425,
+        "se": 0.5519,
+        "p": 0.4413,
+        "n": 1762,
+        "events": 35.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1122,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 3.8392
+      },
+      "unintentional_injury": {
+        "hr": 0.2517,
+        "lower": 0.0316,
+        "upper": 2.0051,
+        "log_hr": -1.3795,
+        "se": 1.0588,
+        "p": 0.1926,
+        "n": 1762,
+        "events": 13.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1122,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 3.8392
+      },
+      "other_causes": {
+        "hr": 0.9813,
+        "lower": 0.6312,
+        "upper": 1.5255,
+        "log_hr": -0.0189,
+        "se": 0.2251,
+        "p": 0.9331,
+        "n": 1762,
+        "events": 140.0,
+        "exposed": 1181,
+        "prevalence_weighted": 0.759,
+        "max_abs_smd_before": 0.8018,
+        "max_abs_smd_after": 0.1122,
+        "ps_range": [
+          0.0744,
+          0.9795
+        ],
+        "weight_max": 3.8392
+      }
+    },
+    "preventive_visit_12m": {
+      "cardiovascular": {
+        "hr": 0.7378,
+        "lower": 0.5065,
+        "upper": 1.0746,
+        "log_hr": -0.3041,
+        "se": 0.1919,
+        "p": 0.113,
+        "n": 1762,
+        "events": 160.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0356,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 4.2152
+      },
+      "cancer": {
+        "hr": 0.7449,
+        "lower": 0.4429,
+        "upper": 1.2528,
+        "log_hr": -0.2946,
+        "se": 0.2653,
+        "p": 0.2668,
+        "n": 1762,
+        "events": 101.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0356,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 4.2152
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 1.468,
+        "lower": 0.7354,
+        "upper": 2.9304,
+        "log_hr": 0.3839,
+        "se": 0.3527,
+        "p": 0.2764,
+        "n": 1762,
+        "events": 35.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0356,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 4.2152
+      },
+      "unintentional_injury": {
+        "hr": 0.6724,
+        "lower": 0.0915,
+        "upper": 4.9382,
+        "log_hr": -0.3969,
+        "se": 1.0173,
+        "p": 0.6964,
+        "n": 1762,
+        "events": 13.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0356,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 4.2152
+      },
+      "other_causes": {
+        "hr": 1.4554,
+        "lower": 0.9511,
+        "upper": 2.2271,
+        "log_hr": 0.3753,
+        "se": 0.217,
+        "p": 0.0838,
+        "n": 1762,
+        "events": 140.0,
+        "exposed": 790,
+        "prevalence_weighted": 0.5592,
+        "max_abs_smd_before": 0.6975,
+        "max_abs_smd_after": 0.0356,
+        "ps_range": [
+          0.0202,
+          0.9189
+        ],
+        "weight_max": 4.2152
+      }
+    },
+    "treatment_visit_12m": {
+      "cardiovascular": {
+        "hr": 1.1858,
+        "lower": 0.6561,
+        "upper": 2.1431,
+        "log_hr": 0.1704,
+        "se": 0.302,
+        "p": 0.5725,
+        "n": 1762,
+        "events": 160.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 1.5586
+      },
+      "cancer": {
+        "hr": 1.3069,
+        "lower": 0.6933,
+        "upper": 2.4634,
+        "log_hr": 0.2676,
+        "se": 0.3234,
+        "p": 0.408,
+        "n": 1762,
+        "events": 101.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 1.5586
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 0.8787,
+        "lower": 0.3239,
+        "upper": 2.3838,
+        "log_hr": -0.1293,
+        "se": 0.5092,
+        "p": 0.7996,
+        "n": 1762,
+        "events": 35.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 1.5586
+      },
+      "unintentional_injury": {
+        "hr": 0.0739,
+        "lower": 0.0102,
+        "upper": 0.5348,
+        "log_hr": -2.6044,
+        "se": 1.0094,
+        "p": 0.0099,
+        "n": 1762,
+        "events": 13.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 1.5586
+      },
+      "other_causes": {
+        "hr": 0.639,
+        "lower": 0.3191,
+        "upper": 1.2798,
+        "log_hr": -0.4478,
+        "se": 0.3544,
+        "p": 0.2063,
+        "n": 1762,
+        "events": 140.0,
+        "exposed": 367,
+        "prevalence_weighted": 0.1894,
+        "max_abs_smd_before": 0.2315,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0391,
+          0.6293
+        ],
+        "weight_max": 1.5586
+      }
+    },
+    "interdental_any": {
+      "cardiovascular": {
+        "hr": 0.857,
+        "lower": 0.6026,
+        "upper": 1.2189,
+        "log_hr": -0.1543,
+        "se": 0.1797,
+        "p": 0.3907,
+        "n": 1760,
+        "events": 160.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 3.1462
+      },
+      "cancer": {
+        "hr": 0.8357,
+        "lower": 0.4341,
+        "upper": 1.6088,
+        "log_hr": -0.1795,
+        "se": 0.3342,
+        "p": 0.5911,
+        "n": 1760,
+        "events": 101.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 3.1462
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 1.0547,
+        "lower": 0.4667,
+        "upper": 2.3837,
+        "log_hr": 0.0533,
+        "se": 0.416,
+        "p": 0.8981,
+        "n": 1760,
+        "events": 35.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 3.1462
+      },
+      "unintentional_injury": {
+        "hr": 23.6064,
+        "lower": 2.8489,
+        "upper": 195.6075,
+        "log_hr": 3.1615,
+        "se": 1.0789,
+        "p": 0.0034,
+        "n": 1760,
+        "events": 13.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 3.1462
+      },
+      "other_causes": {
+        "hr": 0.7954,
+        "lower": 0.4561,
+        "upper": 1.3872,
+        "log_hr": -0.2289,
+        "se": 0.2838,
+        "p": 0.4199,
+        "n": 1760,
+        "events": 139.0,
+        "exposed": 1163,
+        "prevalence_weighted": 0.7343,
+        "max_abs_smd_before": 0.7623,
+        "max_abs_smd_after": 0.0471,
+        "ps_range": [
+          0.0666,
+          0.9681
+        ],
+        "weight_max": 3.1462
+      }
+    },
+    "interdental_daily": {
+      "cardiovascular": {
+        "hr": 0.6468,
+        "lower": 0.3934,
+        "upper": 1.0636,
+        "log_hr": -0.4357,
+        "se": 0.2538,
+        "p": 0.086,
+        "n": 1760,
+        "events": 160.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0343,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 2.6178
+      },
+      "cancer": {
+        "hr": 0.6627,
+        "lower": 0.3793,
+        "upper": 1.1576,
+        "log_hr": -0.4115,
+        "se": 0.2846,
+        "p": 0.1482,
+        "n": 1760,
+        "events": 101.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0343,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 2.6178
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 0.7717,
+        "lower": 0.4131,
+        "upper": 1.4416,
+        "log_hr": -0.2592,
+        "se": 0.3188,
+        "p": 0.4163,
+        "n": 1760,
+        "events": 35.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0343,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 2.6178
+      },
+      "unintentional_injury": {
+        "hr": 3.3212,
+        "lower": 0.6765,
+        "upper": 16.3048,
+        "log_hr": 1.2003,
+        "se": 0.8118,
+        "p": 0.1393,
+        "n": 1760,
+        "events": 13.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0343,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 2.6178
+      },
+      "other_causes": {
+        "hr": 0.9441,
+        "lower": 0.546,
+        "upper": 1.6326,
+        "log_hr": -0.0575,
+        "se": 0.2794,
+        "p": 0.8369,
+        "n": 1760,
+        "events": 139.0,
+        "exposed": 700,
+        "prevalence_weighted": 0.4334,
+        "max_abs_smd_before": 0.3692,
+        "max_abs_smd_after": 0.0343,
+        "ps_range": [
+          0.0218,
+          0.8427
+        ],
+        "weight_max": 2.6178
+      }
+    },
+    "mouthwash_any": {
+      "cardiovascular": {
+        "hr": 1.1561,
+        "lower": 0.8006,
+        "upper": 1.6695,
+        "log_hr": 0.145,
+        "se": 0.1875,
+        "p": 0.4392,
+        "n": 1760,
+        "events": 159.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0102,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 2.5147
+      },
+      "cancer": {
+        "hr": 0.6748,
+        "lower": 0.4346,
+        "upper": 1.0477,
+        "log_hr": -0.3934,
+        "se": 0.2245,
+        "p": 0.0797,
+        "n": 1760,
+        "events": 101.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0102,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 2.5147
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 1.2727,
+        "lower": 0.5203,
+        "upper": 3.1134,
+        "log_hr": 0.2411,
+        "se": 0.4564,
+        "p": 0.5973,
+        "n": 1760,
+        "events": 35.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0102,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 2.5147
+      },
+      "unintentional_injury": {
+        "hr": 5.0946,
+        "lower": 1.2247,
+        "upper": 21.1932,
+        "log_hr": 1.6282,
+        "se": 0.7273,
+        "p": 0.0252,
+        "n": 1760,
+        "events": 13.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0102,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 2.5147
+      },
+      "other_causes": {
+        "hr": 0.8236,
+        "lower": 0.5675,
+        "upper": 1.1952,
+        "log_hr": -0.1941,
+        "se": 0.19,
+        "p": 0.307,
+        "n": 1760,
+        "events": 140.0,
+        "exposed": 1013,
+        "prevalence_weighted": 0.5262,
+        "max_abs_smd_before": 0.1914,
+        "max_abs_smd_after": 0.0102,
+        "ps_range": [
+          0.2849,
+          0.9029
+        ],
+        "weight_max": 2.5147
+      }
+    },
+    "oral_cancer_exam": {
+      "cardiovascular": {
+        "hr": 0.9244,
+        "lower": 0.6029,
+        "upper": 1.4174,
+        "log_hr": -0.0786,
+        "se": 0.2181,
+        "p": 0.7186,
+        "n": 1731,
+        "events": 156.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0541,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 3.5171
+      },
+      "cancer": {
+        "hr": 0.9588,
+        "lower": 0.5884,
+        "upper": 1.5624,
+        "log_hr": -0.0421,
+        "se": 0.2491,
+        "p": 0.8659,
+        "n": 1731,
+        "events": 97.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0541,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 3.5171
+      },
+      "respiratory_incl_pneumonia": {
+        "hr": 0.4091,
+        "lower": 0.1745,
+        "upper": 0.9591,
+        "log_hr": -0.8938,
+        "se": 0.4348,
+        "p": 0.0398,
+        "n": 1731,
+        "events": 35.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0541,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 3.5171
+      },
+      "unintentional_injury": {
+        "hr": 0.5562,
+        "lower": 0.1097,
+        "upper": 2.8211,
+        "log_hr": -0.5866,
+        "se": 0.8285,
+        "p": 0.4789,
+        "n": 1731,
+        "events": 13.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0541,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 3.5171
+      },
+      "other_causes": {
+        "hr": 1.1002,
+        "lower": 0.7473,
+        "upper": 1.6196,
+        "log_hr": 0.0955,
+        "se": 0.1973,
+        "p": 0.6285,
+        "n": 1731,
+        "events": 136.0,
+        "exposed": 629,
+        "prevalence_weighted": 0.4801,
+        "max_abs_smd_before": 0.4815,
+        "max_abs_smd_after": 0.0541,
+        "ps_range": [
+          0.0106,
+          0.8725
+        ],
+        "weight_max": 3.5171
+      }
+    }
+  },
+  "note": "Cause-specific hazards; few events for injury and respiratory deaths, read with caution"
+}
