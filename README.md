@@ -1,7 +1,7 @@
 # oralmort
 
 [![tests](https://github.com/Decadentry/oralmort/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/oralmort/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25615061.svg)](https://doi.org/10.5281/zenodo.25615061)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10-3.12](https://img.shields.io/badge/python-3.10--3.12-blue.svg)](pyproject.toml)
 
@@ -153,6 +153,8 @@ Statistics, CDC. US government works in the public domain; downloaded by `script
 here. Users must follow the NCHS data-use restrictions (no attempt to identify participants).
 
 ## How to cite
+
+Software: [doi:10.5281/zenodo.25615061](https://doi.org/10.5281/zenodo.25615061) (v1.0.0; all versions [doi:10.5281/zenodo.25615060](https://doi.org/10.5281/zenodo.25615060)). Technical note (4 pages, PDF in `docs/`): [doi:10.5281/zenodo.25615097](https://doi.org/10.5281/zenodo.25615097).
 
 See [CITATION.cff](CITATION.cff). Please also cite the source paper (Wang et al., J Dent 2026,
 doi:10.1016/j.jdent.2026.106789) and NCHS for the data.
